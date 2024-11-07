@@ -27,6 +27,7 @@ department_referral | STRING | Name of the department the patient was referred t
 
 ### 2. Import data into Power BI or Excel
 * Working with Power Query
+  * View => Column quality, distribution and profile
 * Explore your data !!
   * Date time format
   * Fistname and lastname (Merge column)
