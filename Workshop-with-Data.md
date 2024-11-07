@@ -29,7 +29,7 @@ department_referral | STRING | Name of the department the patient was referred t
 * Working with Power Query
   * View => Column quality, distribution and profile
 * Explore your data !!
-  * Date time format
-  * Fistname and lastname (Merge column)
+  * Date time format (Change data type)
+  * Fistname and lastname (Transform => Merge column)
 
 
