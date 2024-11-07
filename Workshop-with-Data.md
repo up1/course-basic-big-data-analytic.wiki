@@ -27,4 +27,5 @@ department_referral | STRING | Name of the department the patient was referred t
 
 ### 2. Import data into Power BI or Excel
 * Working with Power Query
+* Explore your data !!
 
