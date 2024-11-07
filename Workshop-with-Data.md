@@ -25,3 +25,6 @@ patient_admin_flag | BOOLEAN | Indicates if the patient is an administrative cas
 patient_waittime | INTEGER | Wait time in minutes for the patient before consultation.
 department_referral | STRING | Name of the department the patient was referred to; None if no referral.
 
+### 2. Import data into Power BI or Excel
+* Working with Power Query
+
