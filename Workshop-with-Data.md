@@ -32,4 +32,7 @@ department_referral | STRING | Name of the department the patient was referred t
   * Date time format (Change data type)
   * Fistname and lastname (Transform => Merge column)
 
+### 3. Create Dashboard
+* [Patients Emergency Room Visit Report](https://www.novypro.com/project/patients-emergency-room-visit-report-1)
+
 
