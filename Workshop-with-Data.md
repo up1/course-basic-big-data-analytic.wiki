@@ -35,4 +35,11 @@ department_referral | STRING | Name of the department the patient was referred t
 ### 3. Create Dashboard
 * [Patients Emergency Room Visit Report](https://www.novypro.com/project/patients-emergency-room-visit-report-1)
 
+### Count data
+  * Create Measure
+
+```
+Total patient = COUNTROWS('Hospital_ER')
+```
+
 
