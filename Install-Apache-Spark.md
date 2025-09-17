@@ -188,3 +188,4 @@ Result
 * https://dev.to/gervaisamoah/comprehensive-guide-to-running-apache-spark-4-with-jupyter-on-ubuntu-for-python-developers-19ph
 * https://phoenixnap.com/kb/install-spark-on-ubuntu
 * https://phoenixnap.com/kb/spark-streaming
+* https://github.com/cerndb/SparkTraining
