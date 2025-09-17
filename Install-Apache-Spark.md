@@ -156,3 +156,29 @@ Start server
 ```
 $nohup jupyter notebook --port 8888 --allow-root  &
 ```
+
+Demo code in Jupyter notebook
+```
+from pyspark.sql import SparkSession
+spark = SparkSession.builder.appName("TestSpark").getOrCreate()
+df = spark.range(10).toDF("num")
+df.show()
+```
+
+Result
+```
++---+
+|num|
++---+
+|  0|
+|  1|
+|  2|
+|  3|
+|  4|
+|  5|
+|  6|
+|  7|
+|  8|
+|  9|
++---+
+```
