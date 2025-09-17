@@ -27,3 +27,25 @@ $echo $JAVA_HOME
 $java -version
 ```
 
+## 2. Install Apache Spark
+```
+$wget https://dlcdn.apache.org/spark/spark-4.0.1/spark-4.0.1-bin-hadoop3.tgz
+
+$tar -xzf spark-4.0.1-bin-hadoop3.tgz
+$mv spark-4.0.1-bin-hadoop3 ~/spark
+```
+
+Config SPARK_HOME in file `~/.bashrc`
+```
+export SPARK_HOME=~/spark
+export PATH=$SPARK_HOME/bin:$PATH
+```
+
+Reload config and test
+```
+$source ~/.bashrc
+
+$echo $SPARK_HOME
+$which pyspark
+```
+
