@@ -85,7 +85,24 @@ export PYSPARK_DRIVER_PYTHON_OPTS="notebook"
 Reload config and test
 ```
 $source ~/.bashrc
-
-$pyspark
 ```
 
+Start Jupyter Notebook
+```
+$jupyter notebook --generate-config
+```
+
+Edit file `~/.jupyter/jupyter_notebook_config.py`
+```
+$vi ~/.jupyter/jupyter_notebook_config.py
+```
+Edit
+```
+c.NotebookApp.ip = '0.0.0.0'
+c.NotebookApp.open_browser = False
+```
+
+Start server
+```
+$nohup jupyter notebook --port 8888 --allow-root  &
+```
