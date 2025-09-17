@@ -189,3 +189,4 @@ Result
 * https://phoenixnap.com/kb/install-spark-on-ubuntu
 * https://phoenixnap.com/kb/spark-streaming
 * https://github.com/cerndb/SparkTraining
+* https://www.kaggle.com/code/padmapriyatr/exploratory-data-analysis-on-netflix-data
