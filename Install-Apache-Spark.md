@@ -49,3 +49,43 @@ $echo $SPARK_HOME
 $which pyspark
 ```
 
+## 3. Setting Up a Python Virtual Environment for Jupyter
+
+Install Python
+```
+$sudo apt install python3.13-full -y
+```
+
+Create Virtual Environment
+```
+$python3 -m venv venv
+$source venv/bin/activate
+```
+
+Install Jupyter Notebook
+```
+$pip install --upgrade pip
+$pip install jupyter
+```
+
+Install PySpark
+```
+$pip install pyspark
+$pip list
+```
+
+## 4. Configuring PySpark to Launch Jupyter
+
+Config Jupyter Integration in file `~/.bashrc`
+```
+export PYSPARK_DRIVER_PYTHON=jupyter
+export PYSPARK_DRIVER_PYTHON_OPTS="notebook"
+```
+
+Reload config and test
+```
+$source ~/.bashrc
+
+$pyspark
+```
+
