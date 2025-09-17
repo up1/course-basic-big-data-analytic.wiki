@@ -102,6 +102,28 @@ Add workers
 $start-worker.sh spark://spark-server-01:7077
 ```
 
+Start spark-shell
+```
+$spark-shell
+
+Welcome to
+      ____              __
+     / __/__  ___ _____/ /__
+    _\ \/ _ \/ _ `/ __/  '_/
+   /___/ .__/\_,_/_/ /_/\_\   version 4.0.1
+      /_/
+         
+Using Scala version 2.13.16 (OpenJDK 64-Bit Server VM, Java 17.0.16)
+Type in expressions to have them evaluated.
+Type :help for more information.
+25/09/17 15:06:27 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Spark context Web UI available at http://10.15.0.5:4040
+Spark context available as 'sc' (master = local[*], app id = local-1758121589638).
+Spark session available as 'spark'.
+
+scala>
+```
+
 ## 5. Configuring PySpark to Launch Jupyter
 
 Config Jupyter Integration in file `~/.bashrc`
