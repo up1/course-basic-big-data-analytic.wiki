@@ -74,7 +74,35 @@ $pip install pyspark
 $pip list
 ```
 
-## 4. Configuring PySpark to Launch Jupyter
+## 4. Start Cluster
+Edit config
+```
+export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
+export PATH=$JAVA_HOME/bin:$PATH
+
+export SPARK_HOME=~/spark
+export PATH=$SPARK_HOME/bin:$PATH
+export PATH=$PATH:$SPARK_HOME/bin:$SPARK_HOME/sbin
+export PYSPARK_PYTHON=/root/demo/venv/bin/python3
+
+export PYSPARK_DRIVER_PYTHON=jupyter
+export PYSPARK_DRIVER_PYTHON_OPTS="notebook"
+```
+
+Start master
+```
+$start-master.sh
+```
+
+Access to UI
+* http://localhost:8080
+
+Add workers
+```
+$start-worker.sh spark://spark-server-01:7077
+```
+
+## 5. Configuring PySpark to Launch Jupyter
 
 Config Jupyter Integration in file `~/.bashrc`
 ```
