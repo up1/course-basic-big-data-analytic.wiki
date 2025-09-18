@@ -98,6 +98,7 @@ Access to UI
 * http://localhost:8080
 
 Add workers
+* check data in file `/etc/hosts`
 ```
 $start-worker.sh spark://spark-server-01:7077
 ```
